@@ -5,6 +5,7 @@
 # Authentication Breakdown
 ![pie_chart_auth_types](https://github.com/sisbell/chatgpt-plugin-store/assets/64116/e24f87ca-aafc-4623-b582-965259e11089)
 
+# Character Counts
 ## name_for_human
 
 Statistic | Value
