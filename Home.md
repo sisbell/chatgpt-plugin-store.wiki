@@ -1,1 +1,1 @@
-Welcome to the chatgpt-plugin-store wiki!
+[Manifest Statistics](https://github.com/sisbell/chatgpt-plugin-store/wiki/Manifest-Statistics)
