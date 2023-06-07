@@ -1,5 +1,5 @@
 
-![line_plot_date_vs_count](https://github.com/sisbell/chatgpt-plugin-store/assets/64116/917b3634-4a1c-4259-a6d7-3d59ad6226de)
+![line_plot_date_vs_count](https://github.com/sisbell/chatgpt-plugin-store/assets/64116/3f32b8d4-5678-4f4f-9e6f-69c4af90df6d)
 
 
 |Date       | Count|
@@ -14,3 +14,10 @@
 |2023-05-29 |   160|
 |2023-05-30 |   159|
 |2023-05-31 |   192|
+|2023-06-01 |   218|
+|2023-06-02 |   222|
+|2023-06-03 |   250|
+|2023-06-04 |   253|
+|2023-06-05 |   258|
+|2023-06-06 |   269|
+|2023-06-07 |   264|
