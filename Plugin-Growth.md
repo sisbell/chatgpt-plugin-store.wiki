@@ -1,5 +1,5 @@
 
-![line_plot_date_vs_count](https://github.com/sisbell/chatgpt-plugin-store/assets/64116/9719c9bc-e4df-4f85-adbd-ecd541c922ae)
+![line_plot_date_vs_count](https://github.com/sisbell/chatgpt-plugin-store/assets/64116/a7d5e722-b501-4ae9-9879-92ef454bd11e)
 
 
 
@@ -26,3 +26,6 @@
 |2023-06-09 |   273|
 |2023-06-10 |   291|
 |2023-06-11 |   388|
+|2023-06-12 |   387|
+|2023-06-13 |   385|
+|2023-06-14 |   420|
